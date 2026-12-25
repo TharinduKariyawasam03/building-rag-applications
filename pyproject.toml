@@ -1,0 +1,32 @@
+[project]
+name = "3-rag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "IT24103582", email = "IT24103582@my.sliit.lk" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "faiss-cpu>=1.16.1",
+    "fonttools>=4.69.1",
+    "langchain>=1.6.0",
+    "langchain-community>=0.4.2",
+    "langchain-google-genai>=4.6.0",
+    "langchain-groq>=1.2.1",
+    "langchain-text-splitters>=1.2.0",
+    "pageindex>=0.8.13",
+    "pypdf>=7.4.0",
+    "python-dotenv>=1.2.4",
+    "rank-bm25>=0.2.2",
+]
+
+[project.scripts]
+3-rag = "_3_rag:main"
+
+[tool.uv.build-backend]
+module-name = "_3_rag"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

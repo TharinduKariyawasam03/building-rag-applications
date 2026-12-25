@@ -1,0 +1,2 @@
+Machine learning lets computers learn patterns from data.
+Supervised learning uses labelled examples.

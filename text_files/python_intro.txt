@@ -1,0 +1,2 @@
+Python is a high-level programming language.
+It is used for web apps, data science and automation.
